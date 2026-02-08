@@ -1,8 +1,5 @@
-mod models;
-mod db;
-mod handlers;
-
 use actix_web::{web, App, HttpServer};
+use cvv_generator::{db, handlers};
 use sqlx::postgres::PgPoolOptions;
 use dotenv::dotenv;
 use std::env;
